@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Price Prediction</title>
+</head>
+
+<body>
+
+  <h2>Predict % Change</h2>
+
+  <input id="day" placeholder="Day">
+  <input id="month" placeholder="Month">
+  <input id="year" placeholder="Year">
+
+  <br><br>
+
+  <button onclick="predict('lr')">Linear</button>
+  <button onclick="predict('ridge')">Ridge</button>
+  <button onclick="predict('dt')">Decision Tree</button>
+  <button onclick="predict('rf')">Random Forest</button>
+
+  <h3 id="result"></h3>
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>
